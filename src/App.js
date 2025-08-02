@@ -1,24 +1,40 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from "react";
+import { Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+ import FloatingCart from "./components/FloatingCart";
+// import SmartCartButton from "./components/SmartCartbutton";
+import WhatsAppButton from "./components/WhatsAppButton";
+import Home from "./pages/Home";
+//import Products from "./pages/Products";
+import ProductDetails from "./pages/ProductDetails";
+import Cart from "./pages/Cart";
+import Checkout from "./pages/Checkout";
+import OrderSuccess from "./pages/OrderSuccess";
+import ProductsPage from "./pages/ProductsPage";
 
 function App() {
+  const [selectedCategory, setSelectedCategory] = useState("all");
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      <Navbar onCategorySelect={setSelectedCategory} />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route
+          path="/products"
+          element={<ProductsPage selectedCategory={selectedCategory} />}
+        />
+        {/* <Route path="/products" element={<Products />} /> */}
+        <Route path="/product/:id" element={<ProductDetails />} />
+        <Route path="/cart" element={<Cart />} />
+        <Route path="/checkout" element={<Checkout />} />
+        <Route path="/order-success" element={<OrderSuccess />} />
+      </Routes>
+      <FloatingCart />
+      {/* <SmartCartButton /> */}
+      <WhatsAppButton />  
+      <Footer />
+    </>
   );
 }
 

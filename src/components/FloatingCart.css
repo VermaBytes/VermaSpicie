@@ -1,0 +1,81 @@
+.floating-cart {
+  position: fixed;
+  bottom: 70px;
+  right: 25px;
+  background: linear-gradient(135deg, #f65727, #ffbb6a);
+  color: white;
+  padding: 14px 18px;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+  z-index: 9999;
+}
+
+.floating-cart:hover {
+  transform: scale(1.05);
+}
+
+/* 🛒 Cart Icon */
+.cart-icon {
+  font-size: 1.4rem;
+}
+
+/* 🔴 Badge */
+.cart-badge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: red;
+  color: white;
+  padding: 2px 7px;
+  border-radius: 50%;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+/* 💰 Hover Popup */
+.cart-popup {
+  position: absolute;
+  bottom: 65px;
+  right: 0;
+  background: white;
+  color: #333;
+  padding: 12px 15px;
+  width: 200px;
+  border-radius: 8px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: fadeIn 0.3s ease;
+}
+
+.cart-popup p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+}
+
+.cart-popup .cart-total {
+  font-weight: 600;
+  color: #ff7b54;
+}
+
+.cart-popup button {
+  margin-top: 8px;
+  padding: 6px 12px;
+  background: linear-gradient(135deg, #ff7b54, #ffbb6a);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.3s ease;
+}
+
+.cart-popup button:hover {
+  background: linear-gradient(135deg, #ff914d, #ffb067);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}

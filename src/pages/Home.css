@@ -1,0 +1,246 @@
+/* ====== HOME PAGE CONTAINER ====== */
+.home {
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+  background: #fffaf5;
+}
+
+/* ====== HERO SECTION ====== */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 8%;
+  background: linear-gradient(135deg, #ffecd2, #fcb69f);
+  border-radius: 16px;
+  margin-bottom: 50px;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+/* Left content */
+.hero-content {
+  flex: 1;
+  max-width: 500px;
+}
+
+.hero-content h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.shop-btn {
+  background: linear-gradient(135deg, #ff7b54, #ffbb6a);
+  color: white;
+  padding: 14px 28px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 12px rgba(255, 100, 50, 0.3);
+}
+
+.shop-btn:hover {
+  background: linear-gradient(135deg, #ff914d, #ffb067);
+  transform: translateY(-2px);
+}
+
+/* ====== HERO IMAGE ====== */
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-image img {
+  max-width: 380px;
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  box-shadow: 0 12px 35px rgba(255, 125, 70, 0.35);
+}
+
+.hero-image img:hover {
+  transform: scale(1.05) rotate(-3deg);
+  box-shadow: 0 20px 40px rgba(255, 100, 50, 0.45);
+}
+h1 span{
+  color: red;
+}
+.chi{
+  color: green;
+}
+
+/* ====== FLYING SPICES ANIMATION ====== */
+.hero::before,
+.hero::after {
+  content: "🌶";
+  position: absolute;
+  font-size: 2rem;
+  animation: flySpices 6s linear infinite;
+  opacity: 0.8;
+  color: #f9d804eb;
+}
+
+.hero::after {
+  content: "🧄";
+  left: 80%;
+  top: 10%;
+  animation-delay: 3s;
+}
+
+/* ====== FLYING SPICES ANIMATION ====== */
+.hero .spice {
+  position: absolute;
+  font-size: 2rem;
+  opacity: 0.8;
+  animation: flySpices 6s linear infinite;
+}
+
+/* Individual Spices Positions */
+.spice1 { top: 10%; left: 5%; animation-delay: 0s; }
+.spice2 { top: 20%; right: 10%; animation-delay: 1s; }
+.spice3 { top: 50%; left: 8%; animation-delay: 2s; }
+.spice4 { top: 70%; right: 15%; animation-delay: 3s; }
+.spice5 { top: 30%; left: 50%; animation-delay: 4s; }
+.spice6 { top: 80%; left: 20%; animation-delay: 5s; }
+.spice7 { top: 60%; right: 5%; animation-delay: 1.5s; }
+.spice8 { top: 40%; left: 30%; animation-delay: 2.5s; }
+.spice9 { top: 15%; right: 40%; animation-delay: 3.5s; }
+.spice10 { top: 85%; right: 30%; animation-delay: 4.5s; }
+
+@keyframes flySpices {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translateY(-30px) rotate(20deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0) rotate(-20deg);
+    opacity: 0.8;
+  }
+}
+
+@keyframes flySpices {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translateY(-30px) rotate(20deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0) rotate(-20deg);
+    opacity: 0.8;
+  }
+}
+
+/* ====== FEATURED SECTION ====== */
+.featured {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.featured h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.products-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+/* ====== PROMO BANNER ====== */
+.promo-banner {
+  text-align: center;
+  background: linear-gradient(135deg, #ffe8dc, #fff3e2);
+  padding: 35px 20px;
+  border-radius: 12px;
+  margin-top: 20px;
+  box-shadow: 0 6px 20px rgba(255, 145, 77, 0.15);
+}
+
+.promo-banner h3 {
+  font-size: 1.8rem;
+  color: #ff7b54;
+  margin-bottom: 10px;
+}
+
+.promo-banner p {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 15px;
+}
+
+.banner-btn {
+  background: #ff7b54;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.banner-btn:hover {
+  background: #ff5f3a;
+}
+
+/* ====== RESPONSIVE DESIGN ====== */
+@media (max-width: 1024px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 50px 5%;
+  }
+  .hero-image img {
+    max-width: 300px;
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-content h1 {
+    font-size: 2.2rem;
+  }
+  .hero-content p {
+    font-size: 1rem;
+  }
+  .products-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .shop-btn,
+  .banner-btn {
+    width: 100%;
+    padding: 12px;
+  }
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+}

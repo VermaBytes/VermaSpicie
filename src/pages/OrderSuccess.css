@@ -1,0 +1,14 @@
+.success-container {
+  text-align: center;
+  margin-top: 80px;
+}
+
+.success-container h1 {
+  color: #ff7b54;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.success-container button {
+  margin-top: 20px;
+}
